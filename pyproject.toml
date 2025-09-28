@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "rag-demo"
+version = "0.1.0"
+description = ""
+authors = ["cadot.vn@gmail..com>"]
+readme = "README.md"
+packages = [{include = "rag_demo"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+cohere = "^5.17.0"
+langchain = "^0.3.27"
+sentence-transformers = "^5.1.0"
+fastapi = "^0.116.1"
+uvicorn = "^0.35.0"
+python-dotenv = "^1.1.1"
+pinecone = "^7.3.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
